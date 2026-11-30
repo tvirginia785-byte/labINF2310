@@ -26,4 +26,4 @@ chmod +x organizar-archivos.sh
 - Permisos octales 755, 644 y 444, ya que en un directorio la `x` significa entrar.
 - Que las carpetas generadas no se versionan: para eso esta el `.gitignore`.
 
-## Que quedo 
+## Que quedo al final
